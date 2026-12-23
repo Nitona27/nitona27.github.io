@@ -1,0 +1,12 @@
+{
+ "people": {
+  "silk": { "name": "雲龍シルク", "url": "https://www.tiktok.com/@shiruku_world", "icon": "img/cast/silk.webp" },
+  "meme": { "name": "終憶めめ", "url": "https://www.tiktok.com/@meme_eto", "icon": "img/cast/meme.webp" },
+  "mei":  { "name": "刹那瞑", "url": "https://www.tiktok.com/@se2namei", "icon": "img/cast/mei.webp" },
+  "maru": { "name": "まるっぽいな", "url": "https://www.tiktok.com/@maru_game_ch", "icon": "img/cast/maru.webp" }
+ },
+ "nights": [
+  { "id": "n1", "title": "第1夜", "date": "12月25日", "day": "金", "start": "2026-12-25T21:00:00+09:00", "cast": ["silk", "meme", "mei"] },
+  { "id": "n2", "title": "第2夜", "date": "12月26日", "day": "土", "start": "2026-12-26T21:00:00+09:00", "cast": ["silk", "meme", "maru"] }
+ ]
+}

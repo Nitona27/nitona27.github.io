@@ -1,0 +1,258 @@
+{
+ "updated": "2026-12-24T06:36+09:00",
+ "final": false,
+ "gifts": [
+  {
+   "key": "follower",
+   "label": "フォローで村人",
+   "gift": "フォロー",
+   "coins": 0
+  },
+  {
+   "key": "cookie",
+   "label": "クッキーで回復",
+   "gift": "バラ",
+   "coins": 1
+  },
+  {
+   "key": "snowball",
+   "label": "顔に雪玉",
+   "gift": "びっくりした魚",
+   "coins": 1
+  },
+  {
+   "key": "coal",
+   "label": "カバンに石炭",
+   "gift": "GG",
+   "coins": 1
+  },
+  {
+   "key": "heartme",
+   "label": "ハートミーで銅ゴーレム",
+   "gift": "ハートミー",
+   "coins": 1
+  },
+  {
+   "key": "icicle",
+   "label": "つららが3本落ちる",
+   "gift": "ニャオ",
+   "coins": 5
+  },
+  {
+   "key": "milk",
+   "label": "ココアプロテイン",
+   "gift": "おまもり",
+   "coins": 5
+  },
+  {
+   "key": "cracker",
+   "label": "クラッカーで驚かす",
+   "gift": "フィンガーハート",
+   "coins": 5
+  },
+  {
+   "key": "minigift",
+   "label": "靴下ガチャ",
+   "gift": "友情ネックレス",
+   "coins": 10
+  },
+  {
+   "key": "frozen",
+   "label": "3秒こおらせる",
+   "gift": "アイスバー",
+   "coins": 10
+  },
+  {
+   "key": "ornament",
+   "label": "ツリーに名前を飾る",
+   "gift": "キャロルクッキー",
+   "coins": 10
+  },
+  {
+   "key": "mini",
+   "label": "ちびにする",
+   "gift": "ローザ",
+   "coins": 10
+  },
+  {
+   "key": "killerbunny",
+   "label": "殺人ウサギを放つ",
+   "gift": "ふっかちゃん",
+   "coins": 10
+  },
+  {
+   "key": "giant",
+   "label": "巨人にする",
+   "gift": "ねば〜る君",
+   "coins": 10
+  },
+  {
+   "key": "shuffle",
+   "label": "持ち物をシャッフル",
+   "gift": "ブラボー！",
+   "coins": 15
+  },
+  {
+   "key": "launch",
+   "label": "ロケットで打ち上げ",
+   "gift": "歌詞メール",
+   "coins": 15
+  },
+  {
+   "key": "pet",
+   "label": "送った人がペットになる",
+   "gift": "香水",
+   "coins": 20
+  },
+  {
+   "key": "skyname",
+   "label": "空に名前を打ち上げ",
+   "gift": "G.O.A.T.バスカー",
+   "coins": 20
+  },
+  {
+   "key": "ginger",
+   "label": "ジンジャー兵を送る",
+   "gift": "ドーナッツ",
+   "coins": 30
+  },
+  {
+   "key": "toy",
+   "label": "ツリーにおもちゃを飾る",
+   "gift": "いちごチョコ",
+   "coins": 30
+  },
+  {
+   "key": "mobgacha",
+   "label": "敵モブガチャ",
+   "gift": "天才",
+   "coins": 50
+  },
+  {
+   "key": "snowman",
+   "label": "味方の雪だるま",
+   "gift": "歌うキノコ",
+   "coins": 99
+  },
+  {
+   "key": "grinch",
+   "label": "アイテムを盗む妖精",
+   "gift": "牛の誘拐",
+   "coins": 99
+  },
+  {
+   "key": "cake",
+   "label": "ケーキで無敵になる",
+   "gift": "小さな王冠",
+   "coins": 99
+  },
+  {
+   "key": "deal",
+   "label": "当たりかハズレか2択箱",
+   "gift": "風船ガム",
+   "coins": 99
+  },
+  {
+   "key": "gobi",
+   "label": "語尾ルーレット",
+   "gift": "フラワーメロディ",
+   "coins": 99
+  },
+  {
+   "key": "toolgacha",
+   "label": "ツールガチャ",
+   "gift": "折り鶴",
+   "coins": 99
+  },
+  {
+   "key": "dare",
+   "label": "無茶ぶりルーレット",
+   "gift": "帽子と口ひげ",
+   "coins": 99
+  },
+  {
+   "key": "snowarmy",
+   "label": "雪だるま軍団",
+   "gift": "キャップ",
+   "coins": 99
+  },
+  {
+   "key": "wreath",
+   "label": "ツリーにリースを飾る",
+   "gift": "パールチャイム",
+   "coins": 99
+  },
+  {
+   "key": "prison",
+   "label": "牢屋に閉じ込める",
+   "gift": "Wanted Stars",
+   "coins": 100
+  },
+  {
+   "key": "hotpotato",
+   "label": "爆弾プレゼント",
+   "gift": "ミシカ ベア",
+   "coins": 100
+  },
+  {
+   "key": "starride",
+   "label": "流れ星で空を一周",
+   "gift": "ハートポーズ",
+   "coins": 100
+  },
+  {
+   "key": "visit",
+   "label": "他の配信者の島へ飛ばす",
+   "gift": "流れるタコ",
+   "coins": 199
+  },
+  {
+   "key": "party",
+   "label": "島を飾り付け",
+   "gift": "ハート",
+   "coins": 199
+  },
+  {
+   "key": "snowfight",
+   "label": "全員で雪合戦",
+   "gift": "サングラス",
+   "coins": 199
+  },
+  {
+   "key": "dog",
+   "label": "武装オオカミの部隊",
+   "gift": "コーギー",
+   "coins": 299
+  },
+  {
+   "key": "goldengift",
+   "label": "金のプレゼント",
+   "gift": "だいすき",
+   "coins": 500
+  },
+  {
+   "key": "statue",
+   "label": "送った人の金の像",
+   "gift": "マネーガン",
+   "coins": 500
+  },
+  {
+   "key": "gacha_rare",
+   "label": "武器ガチャ（レア）",
+   "gift": "銀河",
+   "coins": 1000
+  },
+  {
+   "key": "minion",
+   "label": "全員でミニボス戦",
+   "gift": "クジラのダイビング",
+   "coins": 2150
+  },
+  {
+   "key": "gacha_ultra",
+   "label": "武器ガチャ（ウルトラ）",
+   "gift": "リズミカルなクマ",
+   "coins": 2999
+  }
+ ]
+}
