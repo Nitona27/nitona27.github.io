@@ -41,12 +41,17 @@ let wide = 0; addEventListener('resize', () => { if (innerWidth !== wide) { wide
 // 出演者と、始まるまでの時間
 const link = u => /^https:\/\/([\w-]+\.)*tiktok\.com\//.test(u);
 fetch('data/cast.json', { cache: 'no-cache' }).then(r => r.json()).then(d => {
-  for (const [id, p] of Object.entries(d.people)) {
-    const on = d.nights.filter(n => n.cast.includes(id)), li = el('li'), ok = link(p.url), a = el(ok ? 'a' : 'div'), i = el('img'), t = el('span', 'who'), days = el('span', 'on');
-    if (ok) a.href = p.url;
-    if (p.icon) { Object.assign(i, { src: p.icon, alt: '', width: 120, height: 120 }); a.append(i); }
-    for (const n of on) days.append(el('span', '', n.date.replace('月', '/').replace('日', '')));
-    t.append(el('strong', '', p.name), days, el('span', 'go', ok ? 'TikTokを開く' : 'リンク準備中')); a.append(t); li.append(a); $('faces').append(li);
+  for (const n of d.nights) {
+    const box = el('section'), h = el('h2'), when = el('span'), ul = el('ul');
+    when.append(el('b', '', n.day + '曜'), el('b', '', new Date(n.start).toLocaleTimeString('ja-JP', { timeZone: 'Asia/Tokyo', hour: 'numeric', minute: '2-digit' })));
+    h.append(el('strong', '', n.date.replace('月', '/').replace('日', '')), when);
+    for (const id of n.cast) {
+      const p = d.people[id], ok = link(p.url), a = el(ok ? 'a' : 'div'), li = el('li');
+      if (ok) a.href = p.url;
+      if (p.icon) a.append(Object.assign(el('img'), { src: p.icon, alt: '', width: 120, height: 120 }));
+      a.append(el('span', '', p.name)); li.append(a); ul.append(li);
+    }
+    box.append(h, ul); $('nights').append(box);
   }
   where();
   const tick = () => {
@@ -71,7 +76,7 @@ const kinds = {
 };
 const kindOf = k => Object.keys(kinds).find(n => kinds[n][1].split(' ').includes(k)) || 'other';
 let gifts = [], pick = '', stamp = '', open = false;
-const few = () => innerWidth < 620 ? 6 : 12;
+const few = () => innerWidth < 620 ? 6 : 9;
 // 最初に見せるぶんは、どの種類からも順に選ぶ
 const sample = (all, n) => { const by = {}; for (const g of all) (by[kindOf(g.key)] ??= []).push(g); const out = []; for (let i = 0; out.length < n && i < all.length; i++) for (const k in by) if (by[k][i] && out.length < n) out.push(by[k][i]); return all.filter(g => out.includes(g)); };
 const draw = () => {

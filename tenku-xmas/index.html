@@ -23,7 +23,7 @@
     <div class="scene">
       <picture>
         <source media="(min-width:900px)" srcset="img/hero-wide.webp" width="2600" height="1500">
-        <img src="img/hero.webp" alt="砕けはじめた巨大な金色の星を、ツリーのてっぺんに立つ人が見上げている。遠くの空にも、灯りのついたツリーの島が浮かぶ" width="1200" height="2000" fetchpriority="high">
+        <img src="img/hero.webp" alt="砕けはじめた巨大な金色の星を、ツリーのてっぺんに立つ人が見上げている。遠くの空にも、灯りのついたツリーの島が浮かぶ" width="1500" height="1900" fetchpriority="high">
       </picture>
       <picture class="dark" aria-hidden="true">
         <source media="(min-width:900px)" srcset="img/hero-wide-dark.webp">
@@ -36,11 +36,10 @@
   </div>
   <div class="info">
     <h1><img src="img/logo.webp" alt="天空のXmas！ ―あの星を、こわしたら…！―" width="1300" height="286"></h1>
-    <p class="dates"><span><b>12/25</b><i>金曜<br>21:00</i></span><span><b>12/26</b><i>土曜<br>21:00</i></span></p>
-    <p class="count" id="count"></p>
     <div id="cast">
-      <h2 class="mini">出演者4人が、TikTok LIVEで配信</h2>
-      <ul class="faces" id="faces"></ul>
+      <div class="nights" id="nights"></div>
+      <p class="tap">名前を押すと、その人のTikTok LIVEへ</p>
+      <p class="count" id="count"></p>
     </div>
   </div>
 </header>
@@ -51,20 +50,20 @@
   <h2>空の上の、一人に一本のツリー</h2>
   <p class="lead">2夜連続のマイクラ配信企画です。助けるのも、邪魔するのも、見ているあなたのギフト。</p>
   <div class="scenes">
-    <article><img src="img/scene-star.webp" alt="砕けて飛び散る金色の星" width="1200" height="800" loading="lazy"><h3>よみがえる星</h3><p>てっぺんの星は、何度こわしても元に戻ります。</p></article>
-    <article><img src="img/scene-deer.webp" alt="ツリーの前を駆け上がるトナカイ" width="1200" height="800" loading="lazy"><h3>空飛ぶトナカイ</h3><p>またがれば、島から島へ飛びまわれます。</p></article>
-    <article><img src="img/scene-gift.webp" alt="ツリーの根元に積まれたプレゼント" width="1200" height="800" loading="lazy"><h3>一枚の贈りもの</h3><p>出演者には、自分を描いたイラストが贈られます。</p></article>
+    <article><img src="img/scene-star.webp" alt="砕けて飛び散る金色の星" width="1200" height="800" loading="lazy"><div><h3>よみがえる星</h3><p>てっぺんの星は、何度こわしても元に戻ります。</p></div></article>
+    <article><img src="img/scene-deer.webp" alt="ツリーの前を駆け上がるトナカイ" width="1200" height="800" loading="lazy"><div><h3>空飛ぶトナカイ</h3><p>またがれば、島から島へ飛びまわれます。</p></div></article>
+    <article><img src="img/scene-gift.webp" alt="ツリーの根元に積まれたプレゼント" width="1200" height="800" loading="lazy"><div><h3>一枚の贈りもの</h3><p>出演者には、自分を描いたイラストが贈られます。</p></div></article>
   </div>
 </section>
 
-<section class="wrap" id="gifts">
+<section id="gifts"><div class="wrap">
   <h2>ギフトで、起きること</h2>
   <p class="lead" id="gnote"></p>
   <div class="tabs" id="tabs" role="group" aria-label="ギフトのしぼりこみ"></div>
   <ul class="list" id="list"></ul>
   <button class="more" id="more" type="button" hidden></button>
   <p class="note" id="gtime"></p>
-</section>
+</div></section>
 
 <section class="wrap" id="faq">
   <h2>よくある質問</h2>
@@ -76,6 +75,7 @@
 </section>
 </main>
 
+<section class="last"><p><b>12/25・26</b>両夜とも21:00から</p><a href="#top">出演者を選ぶ</a></section>
 <footer>
   <img src="img/logo.webp" alt="天空のXmas！" width="1300" height="286" loading="lazy">
   <p>企画・制作 STUDIO九十九</p>
