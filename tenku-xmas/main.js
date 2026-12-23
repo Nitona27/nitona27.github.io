@@ -49,7 +49,7 @@ fetch('data/cast.json', { cache: 'no-cache' }).then(r => r.json()).then(d => {
       const p = d.people[id], ok = link(p.url), a = el(ok ? 'a' : 'div'), li = el('li');
       if (ok) a.href = p.url;
       if (p.icon) a.append(Object.assign(el('img'), { src: p.icon, alt: '', width: 120, height: 120 }));
-      a.append(el('span', '', p.name)); li.append(a); ul.append(li);
+      const who = el('span', '', p.name); if (ok) who.append(el('small', '', 'TikTok LIVE')); a.append(who); li.append(a); ul.append(li);
     }
     box.append(h, ul); $('nights').append(box);
   }
